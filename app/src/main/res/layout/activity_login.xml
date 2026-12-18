@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#07141D"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- APP LOGO -->
+
+    <TextView
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:gravity="center"
+        android:text="E"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:background="@drawable/circle_background"
+        android:layout_marginTop="42dp"/>
+
+    <!-- APP NAME -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Echo"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="18dp"/>
+
+    <!-- SUBTITLE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Private • Secure • Yours"
+        android:textColor="#7D8B99"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- PHONE INPUT -->
+
+    <EditText
+        android:id="@+id/phone"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Enter phone (+91...)"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#7D8B99"
+        android:inputType="phone"
+        android:maxLines="1"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- OTP INPUT -->
+
+    <EditText
+        android:id="@+id/otp"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Enter OTP"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#7D8B99"
+        android:inputType="number"
+        android:maxLines="1"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="28dp"/>
+
+    <!-- SEND OTP -->
+
+    <Button
+        android:id="@+id/sendOtp"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Send OTP"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#00A884"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- VERIFY OTP -->
+
+    <Button
+        android:id="@+id/verifyOtp"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Verify OTP"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#1A2732"/>
+
+</LinearLayout>

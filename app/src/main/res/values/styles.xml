@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="KeypadButton">
+
+        <item name="android:layout_width">84dp</item>
+        <item name="android:layout_height">84dp</item>
+
+        <item name="android:layout_margin">8dp</item>
+
+        <item name="android:textSize">24sp</item>
+
+        <item name="android:textStyle">bold</item>
+
+        <item name="android:textColor">#FFFFFF</item>
+
+        <item name="android:backgroundTint">#1E2A36</item>
+
+        <item name="android:elevation">4dp</item>
+
+        <item name="android:fontFamily">sans-serif-medium</item>
+
+    </style>
+
+
+    <style name="PinDot">
+
+        <item name="android:layout_width">16dp</item>
+
+        <item name="android:layout_height">16dp</item>
+
+        <item name="android:layout_margin">10dp</item>
+
+        <item name="android:background">@drawable/dot_empty</item>
+
+    </style>
+</resources>

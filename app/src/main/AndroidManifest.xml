@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- INTERNET -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- AUDIO -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- IMAGES -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <!-- NOTIFICATIONS -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ColorGrid"
+        android:enableOnBackInvokedCallback="true"
+        android:name=".ColorGridApp"
+        android:hardwareAccelerated="true"
+        tools:targetApi="31">
+
+        <!-- SPLASH -->
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+        <!-- LOGIN -->
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+
+        <!-- PATTERN LOCK -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- PASSCODE -->
+
+        <activity
+            android:name=".PasscodeActivity"
+            android:exported="false" />
+
+        <!-- Email_login -->
+
+        <activity
+            android:name=".EmailLoginActivity"
+            android:exported="false"/>
+
+        <!-- HOME SCREEN -->
+
+        <activity
+            android:name=".ChatsActivity"
+            android:exported="false" />
+
+        <!-- CHAT SCREEN -->
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- USERS -->
+
+        <activity
+            android:name=".UsersActivity"
+            android:exported="false" />
+
+        <!-- IMAGE PREVIEW -->
+
+        <activity
+            android:name=".PreviewImageActivity"
+            android:exported="false" />
+
+        <!-- IMAGE VIEWER -->
+
+        <activity
+            android:name=".ImageViewerActivity"
+            android:exported="false" />
+
+        <!-- OPTIONAL RECOVERY -->
+
+        <activity
+            android:name=".RecoveryPinActivity"
+            android:exported="false" />
+
+        <!-- FIREBASE NOTIFICATIONS -->
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+
+            <intent-filter>
+
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+
+            </intent-filter>
+
+        </service>
+
+        <!-- UCROP -->
+
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+    </application>
+
+</manifest>

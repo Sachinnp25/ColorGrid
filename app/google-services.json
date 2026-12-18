@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "79096680922",
+    "firebase_url": "https://colorgridapp-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "colorgridapp",
+    "storage_bucket": "colorgridapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79096680922:android:b236a52ae6b96689ecf0e3",
+        "android_client_info": {
+          "package_name": "com.Sachin.colorgrid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvnHlkf8dK1BngogbEFvGciUzLs17oV9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
